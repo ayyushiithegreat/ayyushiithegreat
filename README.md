@@ -1,5 +1,7 @@
-## Hi there 👋
-# Hi, I'm Arushi 👋
+
+<!--
+**ayyushiithegreat/ayyushiithegreat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ayyushi 👋
 
 ## About Me
 
@@ -18,16 +20,13 @@
 ## Career Goals
 
 - Improve my programming skills
-- Explore ethical hacking and network security
+- Explore network security
 - Build practical technical projects
 - Become a Cyber Security Professional
 
 ## Connect With Me
 
 [GitHub](https://github.com/ayyushiithegreat)
-<!--
-**ayyushiithegreat/ayyushiithegreat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
